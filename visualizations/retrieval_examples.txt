@@ -1,0 +1,113 @@
+================================================================================
+RETRIEVAL EXAMPLES
+================================================================================
+
+[Example 1]
+Query: 2-CEES (raman)
+Text: 2-CEES, C4H9ClS (MW 124.6). Mustard vesicant simulant. MS: m/z 124, 89, 75. Aliphatic sulfide with chlorine isotope. Raman: C-S 700 cm⁻¹, C-Cl 650 cm⁻¹, aliphatic C-H 2900-3000 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] 2-CEES          (score: 0.9846)
+  2. [✓] 2-CEES          (score: 0.9846)
+  3. [✓] 2-CEES          (score: 0.9846)
+  4. [✓] 2-CEES          (score: 0.9846)
+  5. [✓] 2-CEES          (score: 0.9846)
+
+[Example 2]
+Query: 2-CEES (raman)
+Text: 2-CEES, C4H9ClS (MW 124.6). Mustard vesicant simulant. MS: m/z 124, 89, 75. Aliphatic sulfide with chlorine isotope. Raman: C-S 700 cm⁻¹, C-Cl 650 cm⁻¹, aliphatic C-H 2900-3000 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] 2-CEES          (score: 0.9886)
+  2. [✓] 2-CEES          (score: 0.9886)
+  3. [✓] 2-CEES          (score: 0.9886)
+  4. [✓] 2-CEES          (score: 0.9886)
+  5. [✓] 2-CEES          (score: 0.9886)
+
+[Example 3]
+Query: 2-CEES (raman)
+Text: 2-CEES, C4H9ClS (MW 124.6). Mustard vesicant simulant. MS: m/z 124, 89, 75. Aliphatic sulfide with chlorine isotope. Raman: C-S 700 cm⁻¹, C-Cl 650 cm⁻¹, aliphatic C-H 2900-3000 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] 2-CEES          (score: 0.9914)
+  2. [✓] 2-CEES          (score: 0.9914)
+  3. [✓] 2-CEES          (score: 0.9914)
+  4. [✓] 2-CEES          (score: 0.9914)
+  5. [✓] 2-CEES          (score: 0.9914)
+
+[Example 4]
+Query: 2-CEES (ms)
+Text: 2-CEES, C4H9ClS (MW 124.6). Mustard vesicant simulant. MS: m/z 124, 89, 75. Aliphatic sulfide with chlorine isotope. Raman: C-S 700 cm⁻¹, C-Cl 650 cm⁻¹, aliphatic C-H 2900-3000 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] 2-CEES          (score: 0.9924)
+  2. [✓] 2-CEES          (score: 0.9924)
+  3. [✓] 2-CEES          (score: 0.9924)
+  4. [✓] 2-CEES          (score: 0.9924)
+  5. [✓] 2-CEES          (score: 0.9924)
+
+[Example 5]
+Query: DMMP (raman)
+Text: DMMP, C3H9O3P (MW 124.1). Sarin nerve agent simulant. MS: m/z 124, 109, 94, 79, 47. Organophosphate pattern. Raman: strong P=O 1200-1300 cm⁻¹, P-O-C 800-900 cm⁻¹, P-CH3 700 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] DMMP            (score: 0.9891)
+  2. [✓] DMMP            (score: 0.9891)
+  3. [✓] DMMP            (score: 0.9891)
+  4. [✓] DMMP            (score: 0.9891)
+  5. [✓] DMMP            (score: 0.9891)
+
+[Example 6]
+Query: 2-CEES (raman)
+Text: 2-CEES, C4H9ClS (MW 124.6). Mustard vesicant simulant. MS: m/z 124, 89, 75. Aliphatic sulfide with chlorine isotope. Raman: C-S 700 cm⁻¹, C-Cl 650 cm⁻¹, aliphatic C-H 2900-3000 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] 2-CEES          (score: 0.9904)
+  2. [✓] 2-CEES          (score: 0.9904)
+  3. [✓] 2-CEES          (score: 0.9904)
+  4. [✓] 2-CEES          (score: 0.9904)
+  5. [✓] 2-CEES          (score: 0.9904)
+
+[Example 7]
+Query: DMMP (raman)
+Text: DMMP, C3H9O3P (MW 124.1). Sarin nerve agent simulant. MS: m/z 124, 109, 94, 79, 47. Organophosphate pattern. Raman: strong P=O 1200-1300 cm⁻¹, P-O-C 800-900 cm⁻¹, P-CH3 700 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] DMMP            (score: 0.9873)
+  2. [✓] DMMP            (score: 0.9873)
+  3. [✓] DMMP            (score: 0.9873)
+  4. [✓] DMMP            (score: 0.9873)
+  5. [✓] DMMP            (score: 0.9873)
+
+[Example 8]
+Query: 2-CEES (ms)
+Text: 2-CEES, C4H9ClS (MW 124.6). Mustard vesicant simulant. MS: m/z 124, 89, 75. Aliphatic sulfide with chlorine isotope. Raman: C-S 700 cm⁻¹, C-Cl 650 cm⁻¹, aliphatic C-H 2900-3000 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] 2-CEES          (score: 0.9875)
+  2. [✓] 2-CEES          (score: 0.9875)
+  3. [✓] 2-CEES          (score: 0.9875)
+  4. [✓] 2-CEES          (score: 0.9875)
+  5. [✓] 2-CEES          (score: 0.9875)
+
+[Example 9]
+Query: DMMP (ms)
+Text: DMMP, C3H9O3P (MW 124.1). Sarin nerve agent simulant. MS: m/z 124, 109, 94, 79, 47. Organophosphate pattern. Raman: strong P=O 1200-1300 cm⁻¹, P-O-C 800-900 cm⁻¹, P-CH3 700 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] DMMP            (score: 0.9935)
+  2. [✓] DMMP            (score: 0.9935)
+  3. [✓] DMMP            (score: 0.9935)
+  4. [✓] DMMP            (score: 0.9935)
+  5. [✓] DMMP            (score: 0.9935)
+
+[Example 10]
+Query: DMMP (ms)
+Text: DMMP, C3H9O3P (MW 124.1). Sarin nerve agent simulant. MS: m/z 124, 109, 94, 79, 47. Organophosphate pattern. Raman: strong P=O 1200-1300 cm⁻¹, P-O-C 800-900 cm⁻¹, P-CH3 700 cm⁻¹. No aromatic.
+
+Top-5 Retrievals:
+  1. [✓] DMMP            (score: 0.9935)
+  2. [✓] DMMP            (score: 0.9935)
+  3. [✓] DMMP            (score: 0.9935)
+  4. [✓] DMMP            (score: 0.9935)
+  5. [✓] DMMP            (score: 0.9935)
